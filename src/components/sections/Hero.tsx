@@ -79,6 +79,15 @@ export default function Hero() {
               >
                 {t("actions.contact")}
               </a>
+
+              <a
+                href="https://wa.me/201019562810"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center justify-center rounded-full bg-emerald-600 px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all duration-300 hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 active:scale-[0.98]"
+              >
+                {t("actions.whatsapp")}
+              </a>
             </div>
           </div>
 
