@@ -10,6 +10,7 @@ import enHero from "@Locales/en/hero.json";
 import enAbout from "@Locales/en/about.json";
 import enSkills from "@Locales/en/skills.json";
 import enProjects from "@Locales/en/projects.json";
+import enServices from "@Locales/en/services.json";
 import enExperience from "@Locales/en/experience.json";
 import enCertificates from "@Locales/en/certificates.json";
 import enContact from "@Locales/en/contact.json";
@@ -22,6 +23,7 @@ import arHero from "@Locales/ar/hero.json";
 import arAbout from "@Locales/ar/about.json";
 import arSkills from "@Locales/ar/skills.json";
 import arProjects from "@Locales/ar/projects.json";
+import arServices from "@Locales/ar/services.json";
 import arExperience from "@Locales/ar/experience.json";
 import arCertificates from "@Locales/ar/certificates.json";
 import arContact from "@Locales/ar/contact.json";
@@ -34,6 +36,7 @@ import frHero from "@Locales/fr/hero.json";
 import frAbout from "@Locales/fr/about.json";
 import frSkills from "@Locales/fr/skills.json";
 import frProjects from "@Locales/fr/projects.json";
+import frServices from "@Locales/fr/services.json";
 import frExperience from "@Locales/fr/experience.json";
 import frCertificates from "@Locales/fr/certificates.json";
 import frContact from "@Locales/fr/contact.json";
@@ -52,6 +55,7 @@ i18n
         about: enAbout,
         skills: enSkills,
         projects: enProjects,
+        services: enServices,
         experience: enExperience,
         certificates: enCertificates,
         contact: enContact,
@@ -66,6 +70,7 @@ i18n
         about: arAbout,
         skills: arSkills,
         projects: arProjects,
+        services: arServices,
         experience: arExperience,
         certificates: arCertificates,
         contact: arContact,
@@ -80,6 +85,7 @@ i18n
         about: frAbout,
         skills: frSkills,
         projects: frProjects,
+        services: frServices,
         experience: frExperience,
         certificates: frCertificates,
         contact: frContact,
@@ -96,6 +102,7 @@ i18n
       "about",
       "skills",
       "projects",
+      "services",
       "experience",
       "certificates",
       "contact",
