@@ -1,4 +1,4 @@
-import { About, Certificates, Contact, Experience, Hero, Projects, Skills } from "@Components/sections";
+import { About, Certificates, Contact, Experience, Hero, Projects, Services, Skills } from "@Components/sections";
 
 
 export default function Home() {
@@ -8,6 +8,7 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
+      <Services />
       <Experience />
       <Certificates />
       <Contact />
