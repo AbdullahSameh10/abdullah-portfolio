@@ -39,10 +39,17 @@ export default function Projects() {
   const [visibleRatio, setVisibleRatio] = useState(1); // 0..1 how much fits
 
   const visibleProjects = useMemo(
-    () =>
-      activeCategory === "all"
-        ? projects
-        : projects.filter((project) => project.category === activeCategory),
+    () => {
+      const list =
+        activeCategory === "all"
+          ? projects
+          : projects.filter((project) => project.category === activeCategory);
+
+      // Featured projects first, original order kept inside each group
+      return [...list].sort(
+        (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)),
+      );
+    },
     [activeCategory],
   );
 
