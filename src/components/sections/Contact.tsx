@@ -1,5 +1,5 @@
 import { Mail, MessageCircle } from "lucide-react";
-import { FaGithub } from "react-icons/fa"
+import { FaGithub, FaWhatsapp } from "react-icons/fa"
 import { useTranslation } from "react-i18next";
 import { motion, useReducedMotion } from "framer-motion";
 
@@ -124,6 +124,21 @@ export default function Contact() {
                 />
 
                 <span>{t("github.label")}</span>
+              </a>
+
+              <a
+                href="https://wa.me/201019562810"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-sky-500/30 hover:text-sky-500 dark:border-slate-800 dark:bg-slate-950/50 dark:text-slate-300 dark:hover:border-sky-400/30 dark:hover:text-sky-400"
+              >
+                <FaWhatsapp
+                  size={17}
+                  aria-hidden="true"
+                  className="shrink-0 text-slate-400 transition-colors group-hover:text-sky-500 dark:text-slate-500 dark:group-hover:text-sky-400"
+                />
+
+                <span>{t("whatsapp.label")}</span>
               </a>
             </div>
           </motion.div>
