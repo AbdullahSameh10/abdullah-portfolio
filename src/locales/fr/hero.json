@@ -1,13 +1,14 @@
 {
-  "eyebrow": "Développeur Frontend",
+  "eyebrow": "Disponible en freelance",
   "title": {
     "greeting": "Salut, je suis",
     "name": "Abdullah Sameh"
   },
-  "description": "Je crée des expériences web modernes, réactives et de haute précision avec React et TypeScript.",
+  "description": "Je crée des sites rapides et responsives avec React et TypeScript pour les petites entreprises et les startups.",
   "actions": {
     "projects": "Voir les projets",
-    "contact": "Discutons"
+    "contact": "Discutons",
+    "whatsapp": "Discuter sur WhatsApp"
   },
   "scroll": "Faire défiler pour explorer"
 }
