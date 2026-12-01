@@ -1,13 +1,14 @@
 {
-  "eyebrow": "Frontend Developer",
+  "eyebrow": "Available for freelance",
   "title": {
     "greeting": "Hi, I'm",
     "name": "Abdullah Sameh"
   },
-  "description": "I build modern, responsive, and pixel-perfect web experiences with React and TypeScript.",
+  "description": "I build fast, responsive websites with React and TypeScript for small businesses and startups.",
   "actions": {
     "projects": "View Projects",
-    "contact": "Let's Talk"
+    "contact": "Let's Talk",
+    "whatsapp": "Chat on WhatsApp"
   },
   "scroll": "Scroll to explore"
 }
