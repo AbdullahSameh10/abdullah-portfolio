@@ -1,0 +1,36 @@
+{
+  "eyebrow": "Services",
+  "title": "What I can build for you",
+  "description": "Simple projects, clear timelines, and a fixed price before I start.",
+  "items": {
+    "landing": {
+      "title": "Landing page",
+      "description": "A single responsive page in React + TypeScript, fast on mobile and ready for Google.",
+      "time": "3 to 5 days"
+    },
+    "business": {
+      "title": "Business site",
+      "description": "Up to 5 pages, a contact form, and a basic SEO setup.",
+      "time": "1 to 2 weeks"
+    },
+    "figma": {
+      "title": "Figma to code",
+      "description": "You send the design, I build it in React + Tailwind, matching the design.",
+      "time": "3 to 7 days, depending on the screens"
+    },
+    "fixes": {
+      "title": "Fixes on an existing site",
+      "description": "Mobile layout, performance, or accessibility problems on a site you already have.",
+      "time": "1 to 3 days"
+    }
+  },
+  "process": {
+    "title": "How it works",
+    "steps": [
+      "You tell me what you need, and I send you a fixed price and a delivery date.",
+      "I build the first version and send it to you to review.",
+      "Two rounds of changes are included.",
+      "I deliver the code, deploy it, and hand over everything."
+    ]
+  }
+}
