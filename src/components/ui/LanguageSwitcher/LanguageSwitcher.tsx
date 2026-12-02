@@ -112,7 +112,7 @@ export default function LanguageSwitcher() {
       <button
         ref={buttonRef}
         type="button"
-        aria-label={`Current language ${currentLanguage.nativeName}`}
+        aria-label={`${currentLanguage.code} - current language: ${currentLanguage.nativeName}`}
         aria-haspopup="menu"
         aria-expanded={open}
         aria-controls="language-menu"
