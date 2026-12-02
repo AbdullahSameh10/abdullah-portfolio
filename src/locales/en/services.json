@@ -6,22 +6,22 @@
     "landing": {
       "title": "Landing page",
       "description": "A single responsive page in React + TypeScript, fast on mobile and ready for Google.",
-      "time": "3 to 5 days"
+      "time": "1 to 2 days"
     },
     "business": {
       "title": "Business site",
       "description": "Up to 5 pages, a contact form, and a basic SEO setup.",
-      "time": "1 to 2 weeks"
+      "time": "Up to 2 days"
     },
     "figma": {
       "title": "Figma to code",
       "description": "You send the design, I build it in React + Tailwind, matching the design.",
-      "time": "3 to 7 days, depending on the screens"
+      "time": "1 to 2 days, depending on the screens"
     },
     "fixes": {
       "title": "Fixes on an existing site",
       "description": "Mobile layout, performance, or accessibility problems on a site you already have.",
-      "time": "1 to 3 days"
+      "time": "1 to 2 days"
     }
   },
   "process": {
