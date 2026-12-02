@@ -448,7 +448,7 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
 
             {/* Resume */}
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}Abdullah_Sameh_CV.pdf`}
               download
               tabIndex={open ? 0 : -1}
               className="flex min-h-11 items-center justify-center rounded-xl bg-sky-500 px-4 text-sm font-semibold text-white shadow-lg shadow-sky-500/20 transition-all duration-300 hover:bg-sky-600 hover:shadow-xl hover:shadow-sky-500/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2 active:scale-[0.98]"
