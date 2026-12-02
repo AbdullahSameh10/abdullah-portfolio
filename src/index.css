@@ -11,10 +11,12 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   min-height: 100vh;
+  overflow-x: clip;
   @apply bg-neutral-100 text-gray-900 dark:bg-gray-950 dark:text-white;
 }
 
