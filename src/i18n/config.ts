@@ -110,10 +110,31 @@ i18n
     ],
 
     fallbackLng: "en",
+    supportedLngs: ["en", "ar", "fr"],
+    nonExplicitSupportedLngs: true,
+    load: "languageOnly",
+
+    detection: {
+      order: ["localStorage", "navigator", "htmlTag"],
+      caches: ["localStorage"],
+    },
 
     interpolation: {
       escapeValue: false,
     },
   });
+
+const applyDocumentLanguage = (language?: string) => {
+  const code = (language ?? "en").split("-")[0];
+
+  document.documentElement.lang = code;
+  document.documentElement.dir = code === "ar" ? "rtl" : "ltr";
+};
+
+applyDocumentLanguage(i18n.resolvedLanguage ?? i18n.language);
+
+i18n.on("languageChanged", () => {
+  applyDocumentLanguage(i18n.resolvedLanguage ?? i18n.language);
+});
 
 export default i18n;
