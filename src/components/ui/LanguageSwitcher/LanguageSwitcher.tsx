@@ -13,19 +13,14 @@ export default function LanguageSwitcher() {
   const containerRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
 
+  const activeLanguage = i18n.resolvedLanguage ?? i18n.language;
+
   const currentLanguage = useMemo(() => {
     return (
-      languages.find((language) => language.code === i18n.language) ??
+      languages.find((language) => language.code === activeLanguage) ??
       languages[0]
     );
-  }, [i18n.language]);
-
-  useEffect(() => {
-    document.documentElement.lang = i18n.language;
-
-    document.documentElement.dir =
-      i18n.language === "ar" ? "rtl" : "ltr";
-  }, [i18n.language]);
+  }, [activeLanguage]);
 
   useEffect(() => {
     if (!open) return;
