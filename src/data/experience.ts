@@ -5,6 +5,8 @@ export interface Experience {
   type: ExperienceType;
 
 export interface Experience {
+
+export interface Experience {
   key: string;
   type: ExperienceType;
   startYear: number;
