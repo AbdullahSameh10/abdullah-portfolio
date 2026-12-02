@@ -194,7 +194,7 @@ export default function CertificateCarousel({
         <div
           role="group"
           aria-label={t("certificateNavigation")}
-          className="mx-1 flex min-w-0 max-w-[24rem] flex-1 flex-wrap items-center justify-center"
+          className="mx-1 hidden min-w-0 max-w-[24rem] flex-1 flex-wrap items-center justify-center sm:flex"
         >
           {certificates.map((certificate, index) => {
             const isActive = index === activeIndex;
@@ -223,6 +223,11 @@ export default function CertificateCarousel({
           })}
         </div>
 
+        {/* Compact counter for mobile */}
+        <p className="flex-1 text-center text-sm font-medium text-slate-500 dark:text-slate-400 sm:hidden">
+          {activeIndex + 1} / {certificates.length}
+        </p>
+
         {/* Next */}
         <button
           type="button"
@@ -234,7 +239,7 @@ export default function CertificateCarousel({
         </button>
       </div>
 
-      <p className="mt-3 text-center text-xs text-slate-400 dark:text-slate-500">
+      <p className="mt-3 hidden text-center text-xs text-slate-400 dark:text-slate-500 sm:block">
         {activeIndex + 1} / {certificates.length}
       </p>
     </div>
