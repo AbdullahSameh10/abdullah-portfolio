@@ -1,12 +1,12 @@
 import type { Project } from "@Types/Project.types";
 
-import calorieTrackerImage from "@Assets/Calorie Tracker.png";
-import cubMartImage from "@Assets/CubMart.png";
-import exclusiveImage from "@Assets/exclusive.png";
-import kanbanBoardImage from "@Assets/kanban board.png";
-import progBlogImage from "@Assets/prog blog.png";
-import tkableImage from "@Assets/Tkable.png";
-import restaurantImage from "@Assets/restaurant.jpg";
+import calorieTrackerImage from "@Assets/calorie-tracker.webp";
+import cubMartImage from "@Assets/cubmart.webp";
+import exclusiveImage from "@Assets/exclusive.webp";
+import kanbanBoardImage from "@Assets/kanban-board.webp";
+import progBlogImage from "@Assets/prog-blog.webp";
+import tkableImage from "@Assets/tkable.webp";
+import restaurantImage from "@Assets/restaurant.webp";
 
 const projects: Project[] = [
   // ============================================================
