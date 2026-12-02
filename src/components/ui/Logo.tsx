@@ -6,7 +6,7 @@ export default function Logo({ compact = false }: LogoProps) {
   return (
     <a
       href="#home"
-      aria-label="Abdullah Sameh"
+      aria-label={compact ? "Abdullah Sameh" : undefined}
       className="group flex cursor-pointer items-center gap-4 select-none"
     >
       {/* Logo */}
@@ -18,18 +18,20 @@ export default function Logo({ compact = false }: LogoProps) {
 
         {/* Initials */}
 
-        <div className="font-sansation relative h-8 w-8">
+        <div aria-hidden="true" className="font-sansation relative h-8 w-8">
           {/* S */}
 
-          <span className="absolute top-1/2 left-[45%] -translate-y-1/2 text-2xl leading-none font-bold text-slate-900 dark:text-white">
-            S
-          </span>
+          <span
+            data-letter="S"
+            className="absolute top-1/2 left-[45%] -translate-y-1/2 text-2xl leading-none font-bold text-slate-900 before:content-[attr(data-letter)] dark:text-white"
+          />
 
           {/* A */}
 
-          <span className="absolute top-1/2 left-1 z-10 -translate-y-1/2 text-2xl leading-none font-bold text-sky-500">
-            A
-          </span>
+          <span
+            data-letter="A"
+            className="absolute top-1/2 left-1 z-10 -translate-y-1/2 text-2xl leading-none font-bold text-sky-500 before:content-[attr(data-letter)]"
+          />
         </div>
       </div>
 
@@ -42,9 +44,9 @@ export default function Logo({ compact = false }: LogoProps) {
           {/* Text */}
 
           <div className="leading-none">
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white">
+            <p className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white">
               <span className="text-sky-500">Abdullah</span> Sameh
-            </h1>
+            </p>
 
             <p className="mt-1 text-[10px] font-medium tracking-[0.38em] text-slate-500 uppercase dark:text-slate-400">
               Frontend Developer
