@@ -1,13 +1,12 @@
 import { Mail, MessageCircle } from "lucide-react";
 import { FaGithub, FaWhatsapp } from "react-icons/fa"
 import { useTranslation } from "react-i18next";
-import { motion, useReducedMotion } from "framer-motion";
+import { m as motion, useReducedMotion } from "framer-motion";
 
 import { Container, Section } from "@Components/layout";
 import { SectionHeading } from "@Components/ui";
 
 import { useRef, useState } from "react";
-import emailjs from "@emailjs/browser";
 
 export default function Contact() {
   const { t } = useTranslation("contact");
@@ -26,6 +25,8 @@ export default function Contact() {
   setStatus("idle");
 
   try {
+    const { default: emailjs } = await import("@emailjs/browser");
+
     await emailjs.sendForm(
       import.meta.env.VITE_EMAIL_SERVICE,
       import.meta.env.VITE_EMAIL_TEMPLATE,

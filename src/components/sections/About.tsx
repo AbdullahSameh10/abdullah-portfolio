@@ -1,6 +1,6 @@
 import { ArrowUpRight, Code2, Layers3, Sparkles } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { motion, useReducedMotion } from "framer-motion";
+import { m as motion, useReducedMotion } from "framer-motion";
 
 import { Container, Section, SectionDivider } from "@Components/layout";
 import { SectionHeading } from "@Components/ui";

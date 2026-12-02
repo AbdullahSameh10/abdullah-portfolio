@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { motion, useReducedMotion } from "framer-motion";
+import { m as motion, useReducedMotion } from "framer-motion";
 import { Clock, Globe, PenTool, Wrench, LayoutTemplate } from "lucide-react";
 
 import { Container, Section, SectionDivider } from "@Components/layout";
