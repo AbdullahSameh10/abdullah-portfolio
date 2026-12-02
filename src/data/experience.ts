@@ -28,6 +28,20 @@ const experience: Experience[] = [
   },
 
   {
+    key: "yat",
+    type: "learning",
+    startYear: 2024,
+    endYear: 2025,
+    technologies: [
+      "python",
+      "tkinter",
+      "turtle",
+      "webDevelopment",
+      "fileHandling",
+    ],
+  },
+
+  {
     key: "deci",
     type: "program",
     startYear: 2024,
@@ -39,20 +53,6 @@ const experience: Experience[] = [
       "css",
       "figma",
       "wireframing",
-    ],
-  },
-
-  {
-    key: "yat",
-    type: "learning",
-    startYear: 2024,
-    endYear: 2025,
-    technologies: [
-      "python",
-      "tkinter",
-      "turtle",
-      "webDevelopment",
-      "fileHandling",
     ],
   },
 
