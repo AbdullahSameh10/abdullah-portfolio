@@ -11,6 +11,19 @@ export interface Experience {
 
 const experience: Experience[] = [
   {
+    key: "selfDirectedLearning",
+    type: "self-directed",
+    startYear: 2017,
+    current: true,
+    technologies: [
+      "programming",
+      "problemSolving",
+      "webDevelopment",
+      "personalProjects",
+    ],
+  },
+
+  {
     key: "almdrasa",
     type: "learning",
     startYear: 2025,
@@ -68,19 +81,6 @@ const experience: Experience[] = [
       "python",
       "electronics",
       "arduino",
-    ],
-  },
-
-  {
-    key: "selfDirectedLearning",
-    type: "self-directed",
-    startYear: 2017,
-    current: true,
-    technologies: [
-      "programming",
-      "problemSolving",
-      "webDevelopment",
-      "personalProjects",
     ],
   },
 ];
