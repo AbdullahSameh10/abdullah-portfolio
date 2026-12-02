@@ -194,7 +194,7 @@ export default function CertificateCarousel({
         <div
           role="group"
           aria-label={t("certificateNavigation")}
-          className="mx-1 hidden min-w-0 max-w-[24rem] flex-1 flex-wrap items-center justify-center sm:flex"
+          className="mx-1 hidden min-w-0 flex-1 flex-nowrap items-center justify-center sm:flex"
         >
           {certificates.map((certificate, index) => {
             const isActive = index === activeIndex;
@@ -208,7 +208,7 @@ export default function CertificateCarousel({
                   number: index + 1,
                 })}
                 onClick={() => goToCertificate(index)}
-                className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full focus-visible:z-10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
+                className="inline-flex h-12 w-7 shrink-0 items-center justify-center rounded-full focus-visible:z-10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
               >
                 <span
                   aria-hidden="true"
