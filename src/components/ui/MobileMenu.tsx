@@ -48,7 +48,7 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
   const firstLinkRef = useRef<HTMLAnchorElement>(null);
 
   const currentLanguage =
-    languages.find((language) => language.code === i18n.language) ??
+    languages.find((language) => language.code === (i18n.resolvedLanguage ?? i18n.language)) ??
     languages[0];
 
   const currentTheme =
