@@ -3,12 +3,6 @@ export type ExperienceType = "self-directed" | "program" | "learning";
 export interface Experience {
   key: string;
   type: ExperienceType;
-
-export interface Experience {
-
-export interface Experience {
-  key: string;
-  type: ExperienceType;
   startYear: number;
   endYear?: number;
   current?: boolean;
@@ -34,6 +28,20 @@ const experience: Experience[] = [
   },
 
   {
+    key: "yat",
+    type: "learning",
+    startYear: 2024,
+    endYear: 2025,
+    technologies: [
+      "python",
+      "tkinter",
+      "turtle",
+      "webDevelopment",
+      "fileHandling",
+    ],
+  },
+
+  {
     key: "deci",
     type: "program",
     startYear: 2024,
@@ -45,20 +53,6 @@ const experience: Experience[] = [
       "css",
       "figma",
       "wireframing",
-    ],
-  },
-
-  {
-    key: "yat",
-    type: "learning",
-    startYear: 2024,
-    endYear: 2025,
-    technologies: [
-      "python",
-      "tkinter",
-      "turtle",
-      "webDevelopment",
-      "fileHandling",
     ],
   },
 
