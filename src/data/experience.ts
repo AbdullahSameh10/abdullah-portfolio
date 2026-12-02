@@ -3,12 +3,6 @@ export type ExperienceType = "self-directed" | "program" | "learning";
 export interface Experience {
   key: string;
   type: ExperienceType;
-
-export interface Experience {
-
-export interface Experience {
-  key: string;
-  type: ExperienceType;
   startYear: number;
   endYear?: number;
   current?: boolean;
