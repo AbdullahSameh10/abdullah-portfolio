@@ -8,7 +8,7 @@
   "actions": {
     "projects": "View Projects",
     "contact": "Let's Talk",
-    "whatsapp": "Chat on WhatsApp"
+    "downloadCv": "Download CV"
   },
   "scroll": "Scroll to explore"
 }
