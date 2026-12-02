@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { Container, Section, SectionDivider } from "@Components/layout";
@@ -81,12 +81,13 @@ export default function Hero() {
               </a>
 
               <a
-                href="https://wa.me/201019562810"
-                target="_blank"
-                rel="noopener noreferrer"
+                href={`${import.meta.env.BASE_URL}Abdullah_Sameh_CV.pdf`}
+                download="Abdullah_Sameh_CV.pdf"
                 className="inline-flex min-h-12 items-center justify-center rounded-full bg-emerald-600 px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all duration-300 hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 active:scale-[0.98]"
               >
-                {t("actions.whatsapp")}
+                <Download size={17} strokeWidth={2.25} aria-hidden="true" className="me-2" />
+
+                {t("actions.downloadCv")}
               </a>
             </div>
           </div>
