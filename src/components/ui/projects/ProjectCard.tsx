@@ -1,6 +1,6 @@
 import { ArrowUpRight, CircleDot } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { motion, useReducedMotion } from "framer-motion";
+import { m as motion, useReducedMotion } from "framer-motion";
 import { SiGithub } from "@icons-pack/react-simple-icons";
 
 import type { Project } from "@Types/Project.types";

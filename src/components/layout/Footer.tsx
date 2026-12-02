@@ -1,6 +1,6 @@
 import { ArrowUp, Mail } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
-import { motion, useReducedMotion } from "framer-motion";
+import { m as motion, useReducedMotion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
 import { Container } from "@Components/layout";

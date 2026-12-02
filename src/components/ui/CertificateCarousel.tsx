@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { motion, useReducedMotion } from "framer-motion";
+import { m as motion, useReducedMotion } from "framer-motion";
 
 import type Certificate from "@Types/Certificate.types";
 
@@ -80,9 +80,10 @@ export default function CertificateCarousel({
             {isImageLoading && !imageError && (
               <div
                 aria-hidden="true"
-                className="absolute inset-3 flex animate-pulse items-center justify-center rounded-xl bg-slate-200 text-xl font-semibold text-slate-950 dark:bg-slate-800 dark:text-slate-300"
+                className="absolute inset-3 flex items-center justify-center rounded-xl text-xl font-semibold text-slate-950 dark:text-slate-300"
               >
-                {tCommon("loading")}
+                <span className="absolute inset-0 animate-pulse rounded-xl bg-slate-200 dark:bg-slate-800" />
+                <span className="relative">{tCommon("loading")}</span>
               </div>
             )}
 
@@ -99,8 +100,9 @@ export default function CertificateCarousel({
             {!imageError && (
               <img
                 src={activeCertificate.previewUrl}
-                referrerPolicy="no-referrer"
                 alt={t(`${activeCertificate.key}.title`)}
+                width={activeCertificate.previewWidth}
+                height={activeCertificate.previewHeight}
                 loading="eager"
                 onLoad={() => setIsImageLoading(false)}
                 onError={() => {

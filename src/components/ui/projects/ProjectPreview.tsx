@@ -42,7 +42,10 @@ export default function ProjectPreview({
           <img
             src={project.image}
             alt={`${title} ${isTerminal ? "terminal output" : "preview"}`}
+            width={720}
+            height={450}
             loading="lazy"
+            decoding="async"
           />
         )}
 

@@ -4,5 +4,7 @@ export default interface Certificate {
   date: string;
   certificateId?: string;
   previewUrl: string;
+  previewWidth: number;
+  previewHeight: number;
   verificationUrl: string;
 }
